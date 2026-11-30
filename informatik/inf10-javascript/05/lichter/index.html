@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Lichter-Rätsel</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #1e2a38; color: #f4f4f4;
+           display: flex; flex-direction: column; align-items: center; padding-top: 30px; }
+    h1 { color: #f6b93b; }
+    #feld { display: grid; grid-template-columns: repeat(5, 64px); gap: 5px; }
+    .lampe { width: 64px; height: 64px; background: #2c3e50; border-radius: 10px; cursor: pointer;
+             display: flex; align-items: center; justify-content: center; color: #9aa7b4; }
+    .an { background: #f6b93b; color: #1e2a38; font-weight: bold; }
+    button { font-size: 1.1em; padding: 8px 16px; margin-top: 18px; border: none; border-radius: 6px; }
+    #meldung { font-size: 1.2em; min-height: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>Lichter-Rätsel</h1>
+  <div id="feld"></div>
+  <button>Neues Spiel</button>
+  <p id="meldung">Klicke, bis alle Lampen aus sind.</p>
+  <script src="lichter.js"></script>
+  <script src="regeln.js"></script>
+</body>
+</html>

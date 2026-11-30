@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Blitzklick</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #1e2a38; color: #f4f4f4;
+           display: flex; flex-direction: column; align-items: center; padding-top: 30px; }
+    h1 { color: #f6b93b; }
+    #flaeche { width: 340px; height: 170px; border: none; border-radius: 12px; font-size: 1.4em;
+               background: #2c3e50; color: #f4f4f4; cursor: pointer; }
+    #flaeche.jetzt { background: #f6b93b; color: #1e2a38; font-weight: bold; }
+    #meldung { font-size: 1.3em; min-height: 1.5em; }
+    #liste { font-size: 1.1em; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>Blitzklick</h1>
+  <button id="flaeche" onclick="tippe()">Start</button>
+  <p id="meldung">Klicke auf Start. Warte, bis die Fläche gelb wird.</p>
+  <div id="liste"></div>
+  <script src="spiel.js"></script>
+  <script src="highscore.js"></script>
+</body>
+</html>
